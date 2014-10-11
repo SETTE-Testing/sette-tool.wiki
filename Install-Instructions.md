@@ -263,7 +263,11 @@ sudo ./install-yices
 - Run the `get-tool.sh` script (located in the `sette-tool/test-generator-tools/jpet` directory)
   - The script downloads the pet executable.
 
-#### Install Symbolic PathFinder
+#### Install Symbolic PathFinder (SPF)
+
+Symbolic PathFinder is and extension for Java PahFinder (JPF). JPF uses the file `~/.jpf/site.properties` as configuration, so if you have previously installed JPF or SPF, you need to do different steps unless you want to override your previous configuration.
+
+If you have **neither** JPF **nor** SPF for your user, please do the following steps (or if you have, you can use another user which does not have JPF configuration and do these steps):
 
 - Run the `get-tool.sh` script (located in the `sette-tool/test-generator-tools/spf` directory)
   - The script checks out the `jpf-core` and `jpf-symbc` repositories and configures JPF (the file is located at `~/.jpf/site.properties`).
@@ -271,6 +275,24 @@ sudo ./install-yices
   - The script updates the JPF/SPF repositories.
 - Run the `build-tool.sh` script
   - The script initiates build on the JPF/SPF projects.
+
+If you already **have JPF** configured on your computer, but **no SPF**, please do the following steps:
+
+- Checkout SPF from the (http://babelfish.arc.nasa.gov/hg/jpf/jpf-symbc)[Mercurial repository]
+- Edit your `~/.jpf/site.properties` configuration file to have both JPF core and SPF enabled:
+```properties
+# JPF site configuration
+jpf-core = [path to your jpf-core directory]/jpf-core
+jpf-symbc = [path to your jpf-symbc directory]/jpf-symbc
+# you might have other JPF components
+
+extensions=\${jpf-core},\${jpf-symbc}
+# you might have other active extensions
+```
+- Build both JPF and SPF with `ant`
+- Edit `sette.properties` and set path the to `RunJPF.jar`.
+
+If you already have **both JPF and SPF** configured on your computer you only need to edit the `sette.properties` and set path the to `RunJPF.jar`.
 
 ### 3.5 Compile SETTE
 
