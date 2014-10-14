@@ -24,6 +24,7 @@ There are several ways to keep your files sync between the two operating systems
    - You can use e.g. [_FreeFileSync_](http://sourceforge.net/projects/freefilesync/) for file synchronization.
  - Share the Windows working directory over the network:
    - You can access and mount it from Linux using Samba.
+   - The files are stored at one location, thus no synchronization is needed, however, using this method the evaluation will be a little bit slower.
  - ~~Share the working folder with VMware:~~
     - Although this would be the trivial solution, we do not recommend, because SETTE generates many files in a short time span and sometimes the files disappear and you have to re-run the VMware configuration script. This behaviour is not detected by SETTE. 
  - ~~Use a cloud service to sync the files:~~
