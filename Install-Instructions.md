@@ -3,17 +3,31 @@ Install Instructions
 <a name="section1"></a>
 ## 1. Overview
 
-In this tutorial you can get familiar with the SETTE framework. At the moment test execution is only available in Linux because certain tools are bound to Linux. However, other features of SETTE only depends on Java SE 7, so any other OS with a Java 7 environment is suitable.
+In this tutorial you can get familiar with the installation and configuration of the SETTE framework. At the moment test execution is only available in Linux because certain tools are bound to Linux. However, other features of SETTE only depends on Java SE 7, so any other OS with a Java 7 environment is suitable.
 
-The following document presents how you can configure a Windows-Linux environment for development. This is the same architecture used by us, and it has the following characteristics:
+From the three tools (CATG, jPET, SPF), CATG requires Linux or Cygwin and jPET requires Linux. Thus, evaluating all the three tools at least a Linux-based OS is needed for tool execution. There are several ways to evaluate test generator tools regarding the environment. The following document presents how you can configure a Linux-only or a Windows-Linux environment for development. We used a Windows-Linux architecture used by us.
 
-- Develop SETTE on Windows
-- Sync the files to a Linux virtual machine
-- Download tools and perform tool execution
-- Sync the files back to the host OS
-- Run the other evaluation phases from the development machine
+### 1.1 Linux-based development machine
 
-For file synchronization we used [_FreeFileSync_](http://sourceforge.net/projects/freefilesync/).
+This solution is simple and clear: use only Linux for development and evaluation. This environment is the best when you would like to quickly set up and try SETTE.
+
+### 1.2 Windows-Linux environment
+
+In this environment tools are installed on Linux but this machine is only used for tool execution. The development of SETTE and the code snippets and the other evaluation phases are carried out on the Windows machine. This environment is ideal for you if your host is Windows, but you do not want to experience performance drawbacks during development. 
+
+There are several ways to keep your files sync between the two operating systems:
+ - Share the Linux partition over Samba:
+   - You can access it from Windows as a Network Drive.
+   - You can even use a separate (independent) hard disk and format it EXT4/NTFS
+     - Our experiences has shown that file transfer throughput is greater for shared EXT4 drives in case of typical SETTE files.
+     - However, the NTFS drive is mountable to Windows if the VM is shut down.
+   - You can use e.g. [_FreeFileSync_](http://sourceforge.net/projects/freefilesync/) for file synchronization.
+ - Share the Windows working directory over the network:
+   - You can access and mount it from Linux using Samba.
+ - ~~Share the working folder with VMware:~~
+    - Although this would be the trivial solution, we do not recommend, because SETTE generates many files in a short time span and sometimes the files disappear and you have to re-run the VMware configuration script. This behaviour is not detected by SETTE. 
+ - ~~Use a cloud service to sync the files:~~
+   - We recommend to avoid this solution, because SETTE and the tools usually generate a lot of small files in a short time span and this can result it slow sync or even conflicts.
 
 <a name="section2"></a>
 ## 2. Installing the virtual machine
@@ -144,7 +158,7 @@ Please follow these steps to mount the NTFS drive in Windows properly:
 
 - Shut down the virtual machine
 - VMware: Map drive
-- Format the mapped drive in Windows Explorer, add label "SETTE-Data"
+- Format the mapped drive in Windows Explorer, add label "SETTE"
 
 #### Remove partition from disk
 
