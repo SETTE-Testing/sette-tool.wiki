@@ -36,7 +36,7 @@ The generator tools are resource intensive, that's why we recommend to use the f
   - 8 GB for system
   - 10 GB for data (independent and persistent)
 
-### 2.1.2 Install Ubuntu 12.04.4 LTS Server (64-bit)
+### 2.1.2 Install Ubuntu 12.04 LTS Server (64-bit)
 
 You can also install a Desktop edition of any other Linux-based OS, however this tutorial focuses on Debian-based systems.
 
