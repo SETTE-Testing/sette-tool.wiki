@@ -3,7 +3,7 @@ How to Use SETTE
 
 ## 1. Overview
 
-This tutorial will demonstrate how to use SETTE. First, please download and build SETTE, its dependencies and the test generator tools (I'm an inline-style link](Install-Instructions#3-set-up-sette). After you are ready, open a terminal and switch to SETTE's directory (if you followed the tutorial, it is ```sette-tool```). Make sure that the ```sette.jar``` exists. If not, you have to build it with the ```./build.sh``` command. 
+This tutorial will demonstrate how to use SETTE. First, please download and build SETTE, its dependencies and the test generator tools ([see here](Install-Instructions#3-set-up-sette)). After you are ready, open a terminal and switch to SETTE's directory (if you followed the tutorial, it is ```sette-tool```). Make sure that the ```sette.jar``` exists. If not, you have to build it with the ```./build.sh``` command. 
 
 Before executing SETTE, the following artifacts must be provided:
 
