@@ -11,7 +11,7 @@ Before executing SETTE, the following artifacts must be provided:
 * The executable of the tool you would like to use
 * Appropriate configuration in the ```sette.properties``` file
 
-## 2 The Workflow
+## 2. The Workflow
 
 The following figure demonstrates the main phases of SETTE. These are the phases of automatic evaluation:
 
