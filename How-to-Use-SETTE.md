@@ -1,7 +1,6 @@
 How to Use SETTE
 ================
 
-<a name="section1"></a>
 ## 1. Overview
 
 This tutorial will demonstrate how to use SETTE. First, please download and build SETTE, its dependencies and the test generator tools (I'm an inline-style link](Install-Instructions#3-set-up-sette). After you are ready, open a terminal and switch to SETTE's directory (if you followed the tutorial, it is ```sette-tool```). Make sure that the ```sette.jar``` exists. If not, you have to build it with the ```./build.sh``` command. 
@@ -11,6 +10,8 @@ Before executing SETTE, the following artifacts must be provided:
 * Code snippets (for example our code snippets)
 * The executable of the tool you would like to use
 * Appropriate configuration in the ```sette.properties``` file
+
+# 2 The Workflow
 
 The following figure demonstrates the main phases of SETTE. These are the phases of automatic evaluation:
 
@@ -22,7 +23,7 @@ The following figure demonstrates the main phases of SETTE. These are the phases
 
 ![SETTE Phases & Artifacts](images/overview-artifacts.png)
 
-## 2. Start SETTE for the first time
+## 3. Start SETTE for the first time
 
 To start SETTE, run the ```./sette.sh``` command. It will display its menu and write information about the tools. If you see an error message, probably the ```sette.properties``` configuration file is not correct.
 
@@ -32,7 +33,7 @@ Starting the ```snippet-browser``` scenario a GUI window is opened which display
 
 ![SETTE Snippet Browser](images/sette-snippet-browser.png)
 
-## 3. Using SETTE to Evaluate Test Input Generator Tools
+## 4. Using SETTE to Evaluate Test Input Generator Tools
 
 To evaluate a tool, you have to execute the formerly mentioned 5 phases respectively. After you select a scenario, you are asked for which tool you would like to use. After executing all the 5 phases, you can export the results to a CSV format and use it for further analysis. 
 
