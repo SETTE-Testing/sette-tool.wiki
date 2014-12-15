@@ -34,7 +34,7 @@ public final class B2d_Linear {
 }
 ```
 
-As you can see, one or several code snippets can be stored in a snippet container. The snippet container must be indicated by the ```@SetteSnippetContainer`` annotation, while the ```@SetteRequiredStatementCoverage``` annotation must be applied on methods which function as code snippets. The annotations can be found in the ```sette-common``` project, so it must be referenced. However, you should not make any other references to SETTE. In the code snippet methods, you can use other classes and call other methods. For further information on SETTE annotations check the JavaDoc of the ```sette-common``` project.
+As you can see, one or several code snippets can be stored in a snippet container. The snippet container must be indicated by the ```@SetteSnippetContainer``` annotation, while the ```@SetteRequiredStatementCoverage``` annotation must be applied on methods which function as code snippets. The annotations can be found in the ```sette-common``` project, so it must be referenced. However, you should not make any other references to SETTE. In the code snippet methods, you can use other classes and call other methods. For further information on SETTE annotations check the JavaDoc of the ```sette-common``` project.
 
 In addition, a code snippet project always has a configuration file (```sette-snippets.properties```) and may have several referenced libraries. Each code snippets can have a corresponding file, which contains the inputs for them to reach the desired coverage. There is an example for the code snippet above:
 
