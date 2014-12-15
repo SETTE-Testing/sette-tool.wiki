@@ -3,7 +3,7 @@ Approach
 
 ## 1. Overview
 
-On this page, we would like to present our approach and methodology in a bottom-up manner. In brief, in order to evaluate and compare test input generator tools, several code snippets were written and all the tools were ordered to generate test inputs for these codes. After generation, we analysed the performance of the tools which included checking whether the generation was successful and the generated results reached the desired coverage. The workflow is summarized in the following figure:
+On this page, we would like to present our approach and methodology in a bottom-up manner. In brief, in order to evaluate and compare test input generator tools, several code snippets were written and all the tools were ordered to generate test inputs for these codes. After generation, we analysed the output of the tools which included checking whether the generation was successful and the generated results reached the desired coverage. The workflow is summarized in the following figure:
 
 ![](images/overview-workflow.png)
 
