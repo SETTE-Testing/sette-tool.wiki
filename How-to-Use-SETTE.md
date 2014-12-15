@@ -15,7 +15,7 @@ Before executing SETTE, the following artifacts must be provided:
 
 The following figure demonstrates the main phases of SETTE. These are the phases of automatic evaluation:
 
-1. ```generate```: since almost all tools require a customized environment to execution, a runner project shall be generated for each of them. This generation includes the copy of the corresponding source files and libraries, removing any dependency to SETTE (like SETTE annotations) from them and creating the files required by the tool (usually test-drivers and configuration files). 
+1. ```generator```: since almost all tools require a customized environment to execution, a runner project shall be generated for each of them. This generation includes the copy of the corresponding source files and libraries, removing any dependency to SETTE (like SETTE annotations) from them and creating the files required by the tool (usually test-drivers and configuration files). 
 2. ```runner```: this is the most time-consuming phase. It runs the tool on all of the code snippets separately in another process, thus SETTE will not affect the behaviour of the test input generator. All the raw outputs (standard and error output) are recorded during this phase.
 3. ```parser```: parses the raw outputs (which were created in the latter phase) to a common XML format. During this phase it is also decided, whether the tool was terminated successfully, or it was not able to start (N/A), exited with an exception (EX) or reached the timeout (T/M). 
 4. ```tests-generator```: generates a JUnit 3 test suite from the parsed output to make the code coverage analysis available.
