@@ -15,4 +15,4 @@ In addition, we have evaluated two other tools manually:
 * EvoSuite: http://evosuite.org
 * Pex: http://research.microsoft.com/en-us/projects/pex/
 
-If you are interested in SETTE, please see the general overview of the [[Approach]] or head to the [[Install Instructions]] page and please follow the tutorial. All the experiment results can be found in the ```sette-results``` repository. If you have any questions or remarks, please feel free to contact us.
+If you are interested in SETTE, please see the general overview of the [[Approach]], then head to the [[Install Instructions]] page and please follow the tutorial ([[How to Use SETTE]]). All the experiment results can be found in the ```sette-results``` repository. If you have any questions or remarks, please feel free to contact us.
