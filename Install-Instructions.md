@@ -28,7 +28,7 @@ There are several ways to keep your files sync between the two operating systems
  - ~~Share the working folder with VMware:~~
     - Although this would be the trivial solution, we do not recommend, because SETTE generates many files in a short time span and sometimes the files disappear and you have to re-run the VMware configuration script. This behaviour is not detected by SETTE. 
  - ~~Use a cloud service to sync the files:~~
-   - We recommend to avoid this solution, because SETTE and the tools usually generate a lot of small files in a short time span and this can result it slow sync or even conflicts.
+   - We recommend to avoid this solution, because SETTE and the tools usually generate a lot of small files in a short time span and this can result in slow sync or even conflicts.
 
 <a name="section2"></a>
 ## 2. Installing the virtual machine
