@@ -214,7 +214,7 @@ Back up the virtual machine.
  
 ### 3.1 Install Java
 
-You can use your favourite JDK, however, if you would like to use Oracle JDK 7 you should do the following steps (please note that the `JAVA\_HOME` environment variable should be set properly):
+You can use your favourite JDK, however, if you would like to use Oracle JDK 7 you should do the following steps (please note that the `JAVA_HOME` environment variable should be set properly):
 
 ```bash
 sudo -i
