@@ -263,7 +263,7 @@ If you have some of these tools already set up, simply skip the corresponding se
 
 - Run the `get-tool.sh` script (located in the `sette-tool/test-generator-tools/catg` directory)
   - The script downloads the v1.03 version of CATG, unpacks it and applies our patch. The patch disables the compilation of CATG tests and makes the tool ready to use for SETTE.
-- Get and install yices2 from http://yices.csl.sri.com/index.shtml
+- Get and install yices2 from http://yices.csl.sri.com/
   - Download the .tar.gz file for Linux (64-bit)
   - Execute the following commands:
 
