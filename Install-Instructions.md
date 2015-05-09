@@ -3,7 +3,7 @@ Install Instructions
 <a name="section1"></a>
 ## 1. Overview
 
-In this tutorial you can get familiar with the installation and configuration of the SETTE framework. At the moment test execution is only available in Linux because certain tools are bound to Linux. However, other features of SETTE only depends on Java SE 7, so any other OS with a Java 7 environment is suitable.
+In this tutorial you can get familiar with the installation and configuration of the SETTE framework. At the moment test execution is only available in Linux because certain tools are bound to Linux. However, other features of SETTE only depends on Java SE 8, so any other OS with a Java 8 environment is suitable.
 
 From the three tools (CATG, jPET, SPF), CATG requires Linux or Cygwin and jPET requires Linux. Thus, evaluating all the three tools at least a Linux-based OS is needed for tool execution. There are several ways to evaluate test generator tools regarding the environment. The following document presents how you can configure a Linux-only or a Windows-Linux environment for development. We used a Windows-Linux architecture used by us.
 
@@ -214,16 +214,16 @@ Back up the virtual machine.
  
 ### 3.1 Install Java
 
-You can use your favourite JDK, however, if you would like to use Oracle JDK 7 you should do the following steps (please note that the `JAVA_HOME` environment variable should be set properly):
+You can use your favourite JDK, however, if you would like to use Oracle JDK 8 you should do the following steps (please note that the `JAVA_HOME` environment variable should be set properly):
 
 ```bash
 sudo -i
 apt-get install python-software-properties
 add-apt-repository ppa:webupd8team/java
 apt-get update 
-apt-get install oracle-java7-installer
-apt-get install oracle-java7-set-default
-echo "JAVA_HOME=/usr/lib/jvm/java-7-oracle/" >> /etc/environment
+apt-get install oracle-java8-installer
+apt-get install oracle-java8-set-default
+echo "JAVA_HOME=/usr/lib/jvm/java-8-oracle/" >> /etc/environment
 ```
 
 Log out and log in to apply the changes.
@@ -322,7 +322,7 @@ If you already have **both JPF and SPF** configured on your computer you only ne
 
 ### 3.6 Run SETTE from Eclipse
 
-- Open Eclipse (any with Java 7 support is eligible)
+- Open Eclipse (any with Java 8 support is eligible)
 - Create a workspace
   - Note that projects physically outside of the workspace can be added to it
   - If you would like run SETTE from Eclipse, your workspace cannot be located in a folder called "sette". We recommend to create the workspace at "[working directory]/workspace" and leave it empty.
