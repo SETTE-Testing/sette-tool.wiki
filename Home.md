@@ -17,6 +17,6 @@ In addition, we have evaluated two other tools manually:
 
 For an overview of the approach and the results see the following paper:
 
-> L. Cseppentő, Z. Micskei. "Evaluating Symbolic Execution-based Test Tools", In Proc. of IEEE Int. Conf. on Software Testing, Verification and Validation (ICST), Graz, Austria, 13-17 April 2015, to appear, [Author's PDF](http://mit.bme.hu/~micskeiz/papers/cseppento-micskei-icst-2015.pdf)
+> L. Cseppentő, Z. Micskei. "Evaluating Symbolic Execution-based Test Tools", In Proc. of IEEE Int. Conf. on Software Testing, Verification and Validation (ICST), Graz, Austria, 13-17 April 2015. DOI: 10.1109/ICST.2015.7102587 [Author's PDF](http://mit.bme.hu/~micskeiz/papers/cseppento-micskei-icst-2015.pdf)
 
 If you are interested in SETTE, please see the general overview of the [[Approach]], then head to the [[Install Instructions]] page and please follow the tutorial ([[How to Use SETTE]]). All the experiment results can be found in the ```sette-results``` repository. If you have any questions or remarks, please feel free to contact us.
