@@ -13,7 +13,7 @@ Currently, the following tools are supported by SETTE (completely automatic exec
 In addition, we have evaluated two other tools manually:
 
 * [EvoSuite](http://evosuite.org)
-* [Pex](http://research.microsoft.com/en-us/projects/pex/)
+* [Pex](http://research.microsoft.com/en-us/projects/pex/) (now called IntelliTest)
 
 For an overview of the approach and the results see the following paper:
 
