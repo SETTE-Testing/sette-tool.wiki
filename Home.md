@@ -7,12 +7,13 @@ With the SETTE framework (not only symbolic execution-based) test input generato
 Currently, the following tools are supported by SETTE (completely automatic execution evaluation):
 
 * [CATG](https://github.com/ksen007/janala2)
+* [EvoSuite](http://evosuite.org)
 * [jPET](http://costa.ls.fi.upm.es/pet/)
+* [Randoop](http://randoop.github.io/randoop/)
 * [Symbolic PathFinder (SPF)](http://babelfish.arc.nasa.gov/trac/jpf/wiki/projects/jpf-symbc)
 
-In addition, we have evaluated two other tools manually:
+In addition, we have evaluated one tool manually:
 
-* [EvoSuite](http://evosuite.org)
 * [Pex](http://research.microsoft.com/en-us/projects/pex/) (now called IntelliTest)
 
 For an overview of the approach and the results see the following paper:
