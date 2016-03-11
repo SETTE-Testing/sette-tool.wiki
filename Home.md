@@ -14,7 +14,7 @@ Currently, the following tools are supported by SETTE (completely automatic exec
 
 In addition, we have evaluated one tool manually:
 
-* [Pex](http://research.microsoft.com/en-us/projects/pex/) (now called [IntelliTest](to https://msdn.microsoft.com/en-us/library/dn823749%28v=vs.140%29.aspx))
+* [Pex](http://research.microsoft.com/en-us/projects/pex/) (now called [IntelliTest](https://msdn.microsoft.com/en-us/library/dn823749%28v=vs.140%29.aspx))
 
 For an overview of the approach and the results see the following paper:
 
