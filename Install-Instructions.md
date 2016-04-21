@@ -35,7 +35,7 @@ There are several ways to keep your files sync between the two operating systems
 
 This section describes how to create the virtual machine used for only tool execution. This is based on _Ubuntu Server_, however, this tutorial applies to the majority of the Debian-based systems and you can also use a desktop edition.
 
-If you are not interested in setting up the development environment and you just want to see SETTE in action, simply install an _Ubuntu Desktop _and jump to section [3. Set up SETTE](#section3).
+If you are not interested in setting up the development environment and you just want to see SETTE in action, simply install an _Ubuntu Desktop_ and jump to section [3. Set up SETTE](#section3).
 
 ## 2.1 Install the operating system and essentials
 
