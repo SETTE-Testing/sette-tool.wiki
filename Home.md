@@ -21,4 +21,19 @@ For an overview of the approach and the results see the following paper:
 
 > L. Cseppentő, Z. Micskei. "Evaluating code-based test input generator tools",  Softw Test Verif Reliab. 2017. DOI: [10.1002/stvr.1627](https://doi.org/10.1002/stvr.1627) ([Author's PDF](http://mit.bme.hu/~micskeiz/papers/cseppento-micskei-stvr-submission.pdf))
 
+To cite SETTE please cite the above paper:
+
+```
+@article {cseppento-stvr-2017,
+    title = {{Evaluating code-based test input generator tools}},
+    author = {Cseppent\H{o}, Lajos and Micskei, Zolt{\'a}n},
+    journal = {{Software Testing, Verification and Validation (ICST), 2015 IEEE 8th International Conference on}},
+    pages = {1-24},
+    year = {2017},
+    doi = {10.1002/stvr.1627},
+    publisher = {Wiley},
+    note = {Early View},
+}
+```
+
 If you are interested in SETTE, please see the general overview of the [[Approach]], then head to the [[Install Instructions]] page and please follow the tutorial ([[How to Use SETTE]]). All the experiment results can be found in the ```sette-results``` repository. If you prefer a quick start, you might want to check out our [screencast](https://youtu.be/2U121BG-GBk?list=PLErPUUzvbfhQoWpqEmjSHNIXa4g8MxqFn) about the framework. If you have any questions or remarks, please feel free to contact us.
