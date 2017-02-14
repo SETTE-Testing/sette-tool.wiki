@@ -1,7 +1,4 @@
-Home
-====
-
-Welcome to the Symbolic Execution-based Test Tool Evaluator (SETTE) wiki!
+Welcome to the **Symbolic Execution-based Test Tool Evaluator (SETTE)** wiki!
 
 With the SETTE framework (not only symbolic execution-based) test input generators can be evaluated and compared. Our objective was to give a _fine-grained_ feedback on several test generators. We collected the important features of imperative languages, implemented a set of code snippets (see ```sette-snippets```), the test generators generated test inputs for them, and based on the results we evaluated the capabilities of the tools.
 
