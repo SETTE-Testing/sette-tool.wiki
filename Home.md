@@ -26,7 +26,7 @@ If you are interested in SETTE, please see the general overview of the [[Approac
 
 For an overview of the approach and the results see the following paper:
 
-> L. Cseppentő, Z. Micskei. "Evaluating code-based test input generator tools",  Softw Test Verif Reliab. 2017. DOI: [10.1002/stvr.1627](https://doi.org/10.1002/stvr.1627) ([Author's PDF](http://mit.bme.hu/~micskeiz/papers/cseppento-micskei-stvr-submission.pdf))
+> L. Cseppentő, Z. Micskei. "Evaluating code-based test input generator tools",  Softw Test Verif Reliab. 2017. DOI: [10.1002/stvr.1627](https://doi.org/10.1002/stvr.1627) ([Author's PDF](http://mit.bme.hu/~micskeiz/papers/cseppento-micskei-stvr.pdf))
 
 To cite the results or SETTE please cite the above paper. BibTeX snippet:
 
@@ -37,9 +37,10 @@ To cite the results or SETTE please cite the above paper. BibTeX snippet:
     journal = {{Software Testing, Verification and Validation (ICST), 2015 IEEE 8th International Conference on}},
     pages = {1-24},
     year = {2017},
+    volume = {27},
+    issue = {6},
     doi = {10.1002/stvr.1627},
     publisher = {Wiley},
-    note = {Early View},
 }
 ```
 
