@@ -34,7 +34,7 @@ To cite the results or SETTE please cite the above paper. BibTeX snippet:
 @article {cseppento-stvr-2017,
     title = {{Evaluating code-based test input generator tools}},
     author = {Cseppent\H{o}, Lajos and Micskei, Zolt{\'a}n},
-    journal = {{Software Testing, Verification and Validation (ICST), 2015 IEEE 8th International Conference on}},
+    journal = {{Software Testing, Verification and Reliability}},
     pages = {1-24},
     year = {2017},
     volume = {27},
